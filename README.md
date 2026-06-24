@@ -1,0 +1,2 @@
+# foqa-dashboard
+monthly
